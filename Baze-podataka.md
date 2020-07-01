@@ -1,2 +1,2 @@
 ### Dizajn!
-[](https://imgur.com/a/3UEhQwD)
+[slikaDizajna](https://imgur.com/a/3UEhQwD)
