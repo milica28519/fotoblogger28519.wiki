@@ -1,2 +1,3 @@
 ### Dizajn!
-[slikaDizajna](https://imgur.com/a/3UEhQwD)
+
+![](https://github.com/milica28519/fotoblogger28519/blob/master/DBdizajn.png)
