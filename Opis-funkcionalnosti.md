@@ -19,9 +19,23 @@ Sve moguce ackije:
 4. `DELETE /Posts/{id}` Delete Post - brisanje posta po Id-u {id} 
 5. `GET /Posts/{id}/comments` Get Post Comments - dohvatanje svih komentara posta (glavni komentari - parentId = null) sa stranicenjem
 6. `GET /Posts/{id}/comments/{commentId}/replies` Get Post Comment Replies - dohvatanje svih komentara koje su replike na komentar sa Id-em {commentId} sa stranicenjem (kao iznad samo umesot parentId = null se pretrazuje po {id}, cilj je da pretraga uvek sadrzi stranicenje a da moze da se ide do bilo kog nivoa replika)
-7. `GET /Posts/{id}/comments/add` Add Post Comment - dodavanje kometara na odabrani post
-8. `GET /Posts/{id}/comments/{commentId}/edit` Edit Post Comment - izmena komentara 
-9. `GET /Posts/{id}/comments/{commentId}/delete` Delete Post Comment - brisanje komentara (u maperu se pirlikom mapiranja iz entitet u dto krije tekst, u bazi ostaje isti)
+7. `POST /Posts/{id}/comments/add` Add Post Comment - dodavanje kometara na odabrani post
+8. `PUT /Posts/{id}/comments/{commentId}/edit` Edit Post Comment - izmena komentara 
+9. `DELETE /Posts/{id}/comments/{commentId}/delete` Delete Post Comment - brisanje komentara (u maperu se pirlikom mapiranja iz entitet u dto krije tekst, u bazi ostaje isti)
+10. `POST /Posts/{id}/comments/{commentId}/upvote` Edit Post Comment - izmena komentara 
+11. `POST /Posts/{id}/comments/{commentId}/downvote` Upvote Comment - upvote komentara 
+12. `DELETE /Posts/{id}/comments/{commentId}/undoVote` Downvote Comment - downvote komentara 
+13. `GET /Logs` Get Use Case Logs - pretraga svih logova akcija nad bazon sa stranicenjem i mogucnoscu pretrage po: 
+ * DateFrom (string) - datum od
+ * DateTo (string) - datum do 
+ * UseCaseId (strinting) - id slucaja koriscenja 
+ * UseCaseName (string) - naziv slucaja koriscenja
+ * Data (string) - podaci request-a 
+ * Actor (string) - username
+14. `GET /Posts/{id}/comments/{commentId}/edit` Remove Vote From Comment - uklanjanje vote-a za komentara 
+15. `GET /Posts/{id}/comments/{commentId}/edit` Remove Vote From Comment - uklanjanje vote-a za komentara 
+16. `GET /Posts/{id}/comments/{commentId}/edit` Remove Vote From Comment - uklanjanje vote-a za komentara 
+
 
 4. `` Get Roles
 5. `` User Registration
@@ -46,6 +60,3 @@ Sve moguce ackije:
 29.	Change User Role
 30.	Change User Allowed UseCases
 31.	Get User Permissions
-32.	Upvote Comment
-33.	Downvote Comment
-34.	Remove Vote From Comment
