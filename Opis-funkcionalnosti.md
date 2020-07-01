@@ -4,9 +4,17 @@ Zamisao je da postoji opcija galerije gde bi useri mogli i da daju ocene slikama
 
 ## Svi end pointi i njihovi kratki opisi:
 Neautorizvani korisnik ima samo 3 akcije:
-1. `POST /Register` Registracija korisnika
+1. `POST /Register` Registracija korisnika. Ulazni parametri (FromForm):
+ * FirstName (string)
+ * LastName (string)
+ * Username (string)
+ * Password (string)
+ * Email (string)
+ * ProfilePhoto (IFormFile)
 2. `PATCH /Users/{id}/activate` Reaktivacija svog profila korisnika (moguce samo ako je sam dekativirao svoj profil, i mora da posalje tacnu sifru)
-3. `POST /Token` Dobijanje Tokena uz prosledjeno korisnicko ime i tacnu lozinku - kako bi postao autorizovani korsinik
+3. `POST /Token` Dobijanje Tokena uz prosledjeno korisnicko ime i tacnu lozinku - kako bi postao autorizovani korsinik. Ulazni parametri (FromBody):
+ * Username (string)
+ * Password (string)
 
 ***
 
