@@ -14,8 +14,15 @@ Autorizovani korsinik mora imati dodeljenu ulogu (Role), a svakoj ulozi je obaze
 Sve moguce ackije:
 1. `GET /Posts/` Get Posts - pretraga svih postova sa stranicenjem
 1. `GET /Posts/{id}` Get Post - dohvatanje pojedinacnog posta po Id-u {id}
-2. `GET /Posts/` Create Posts - kreiranje posta uz upload slike
-3. `GET /Posts/` Edit Post - izmena posta - useri ciji RoleType nije Moderator/Administrator mogu menjati samo postoje 
+2. `GET /Posts/` Create Posts - kreiranje posta uz obavezan upload slike
+3. `PUT /Posts/{id}` Edit Post - izmena posta sa Id-em {id}
+4. `DELETE /Posts/{id}` Delete Post - brisanje posta po Id-u {id} 
+5. `GET /Posts/{id}/comments` Get Post Comments - dohvatanje svih komentara posta (glavni komentari - parentId = null) sa stranicenjem
+6. `GET /Posts/{id}/comments/{commentId}/replies` Get Post Comment Replies - dohvatanje svih komentara koje su replike na komentar sa Id-em {commentId} sa stranicenjem (kao iznad samo umesot parentId = null se pretrazuje po {id}, cilj je da pretraga uvek sadrzi stranicenje a da moze da se ide do bilo kog nivoa replika)
+7. `GET /Posts/{id}/comments/add` Add Post Comment - dodavanje kometara na odabrani post
+8. `GET /Posts/{id}/comments/{commentId}/edit` Edit Post Comment - izmena komentara 
+9. `GET /Posts/{id}/comments/{commentId}/delete` Delete Post Comment - brisanje komentara (u maperu se pirlikom mapiranja iz entitet u dto krije tekst, u bazi ostaje isti)
+
 4. `` Get Roles
 5. `` User Registration
 6. `` Create Role
@@ -28,11 +35,6 @@ Sve moguce ackije:
 13.	Get Photo
 14.	Score Photo
 15.	Remove Score for Photo
-16.	Add Post Comment
-17.	Edit Post Comment
-18.	Delete Post Comment
-19.	Get Post Comments
-20.	Get Post Comment Replies
 21.	Get User
 22.	Get Users
 23.	Edit User
